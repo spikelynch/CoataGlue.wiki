@@ -1,0 +1,7 @@
+CoataGlue is a set of Perl classes and a command line harvest script. It takes datasets with metadata records from a variety of sources and does the following:
+
+* Crosswalks metadata into a standard common metadata format
+* Writes out the common metadata to a ReDBox alerts directory to be ingested into the Research Data Catalogue
+* Adds the payload file(s) to a web host and Fedora Commons repository
+
+The current version works with the three DC18 data capture applications and the current UTS Research Data Catalogue. The software has been designed to be extensible to more data capture formats (using a plugin model) and talks to the Fedora Commons repository using the Catmandu API.
