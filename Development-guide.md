@@ -1,1 +1,1 @@
-[Common Metadata](/wiki/Common-Metadata/)
+[Common Metadata](./Common-Metadata/)
