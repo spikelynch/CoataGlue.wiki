@@ -1,5 +1,5 @@
 * [Perl Dependencies](./Perl-Dependencies)
 * [Unit Tests](./Unit-Tests)
-* [Data Source Deployment](./Data-Source-Deployment)
+* [Configuration](./Configuration)
 * [Damyata Deployment](./Damyata-Deployment)
 * [ReDBox Integration](./ReDBox-Integration)
