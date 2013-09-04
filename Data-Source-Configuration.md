@@ -35,7 +35,7 @@ Each dataset arrives as an XML document, whose second-level elements are parsed 
 * **metadatafile** - a regular expression to match the metadata files
 * **datastreams** - elements with this tag will be interpreted as paths to the payload files.
 
-## Sample Data Source config file
+## Example Data Source config file
 
 
     [Microscopes]
