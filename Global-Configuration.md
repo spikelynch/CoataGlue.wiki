@@ -1,5 +1,3 @@
-## Global configuration
-
 The global configuration file contains settings which apply to all CoataGlue data sources. It's in Config::Std format.
 
 ### General
