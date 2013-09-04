@@ -9,7 +9,7 @@ Note that different sources can use the same converter, and different sources ca
 
 ## Source config file
 
-Each data source must have a section in this config file. The source's name is used as the header. All converter classes require the three config values **converter**, **ids** and **templates**:
+A global config file, usually called DataSources.cf, which has a section for each data source. The source's name is used as the header. All sources must have three config values **converter**, **ids** and **templates**:
 
 * **converter** - the CoataGlue::Converter class to use
 * **ids** - the CoataGlue::ID class to use (currently only CoataGlue::ID::NaiveSequence)
@@ -53,3 +53,19 @@ Each dataset arrives as an XML document, whose second-level elements are parsed 
     metadatafile: ^.*\.xml
     datastreams:  location
 
+## Crosswalk config files and templates
+
+CoataGlue has a single Templates directory (configured by the COATAGLUE_TEMPLATES environment variable) which contains a DATASOURCE.cf crosswalk file for each data source and one ore more directories containing templates for doing more complicated data conversions.  Here's an example of a crosswalk file.
+
+    [metadata]
+    title:          title timestamp
+    project: 	    activity
+    group:          group
+    creator: 	    creator
+    supervisor:     supervisor
+    datecreated:    collectiondate date (\d+)-(\d+)-(\d+) YEAR MON DAY
+    description:    description
+    service:	    service
+    access:         access
+    share:          share
+    datastreams:    location
