@@ -58,14 +58,25 @@ Each dataset arrives as an XML document, whose second-level elements are parsed 
 CoataGlue has a single Templates directory (configured by the COATAGLUE_TEMPLATES environment variable) which contains a DATASOURCE.cf crosswalk file for each data source and one ore more directories containing templates for doing more complicated data conversions.  Here's an example of a crosswalk file.
 
     [metadata]
-    title:          title timestamp
+    title:          title
     project: 	    activity
     group:          group
     creator: 	    creator
     supervisor:     supervisor
-    datecreated:    collectiondate date (\d+)-(\d+)-(\d+) YEAR MON DAY
+    datecreated:    collectiondate
     description:    description
     service:	    service
     access:         access
     share:          share
     datastreams:    location
+
+Each crosswalk file must have a section named "metadata", which maps the source's metadata fields (on the right-hand side) to standard metadata fields (on the left-hand side).
+
+### Crosswalk handlers
+
+Handlers are like small functions which can do common data operations without the need for a template.
+
+* **date $DATEPATTERN YEAR MON DAY** 
+* **map $MAP**
+* **timestamp**
+
