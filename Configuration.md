@@ -4,47 +4,47 @@ The global configuration file contains settings which apply to all CoataGlue dat
 
 ### General
 
-* timeformat - stftime format string for all timestamps
-* store - a writable directory where CoataGlue keeps track of which datasets it has seen and converted
+* **timeformat** - stftime format string for all timestamps
+* **store** - a writable directory where CoataGlue keeps track of which datasets it has seen and converted
 
 ### Publish
 
 Settings for publishing datasets on the web. See [Damyata Deployment](./Damyata-Deployment) for a detailed explanation of how publishing works and exactly how these settings are used.
 
-* datastreams - 'urls' or 'files'. Controls how payloads are sent to Fedora Commons
-* directory - the root directory where datasets are copied to be published on the web. It should contain subdirectories corresponding to different audiences ('public', 'UTS', etc) with appropriate access controls
-* datastreamurl - the base URL of datastreams
-* dataseturl - the base URL of datasets
+* **datastreams** - 'urls' or 'files'. Controls how payloads are sent to Fedora Commons
+* **directory** - the root directory where datasets are copied to be published on the web. It should contain subdirectories corresponding to different audiences ('public', 'UTS', etc) with appropriate access controls
+* **datastreamurl** - the base URL of datastreams
+* **dataseturl** - the base URL of datasets
 
 ### RepositoryCrosswalk
 
 This is a list of key-value pairs which are used to convert the [standard CoataGlue metadata](./Metadata)  fieldss for a dataset (on the right) to the Dublin Core values expected by the Fedora repository (on the left)
 
-* title: title
-* description: description
-* creator: creator
-* date: datecreated
-* identifier: id
-* source: service
+* **title**: title
+* **description**: description
+* **creator**: creator
+* **date**: datecreated
+* **identifier**: id
+* **source**: service
 
 ### PersonCrosswalk
 
 A list of key-value pairs which are used to crosswalk the return values from the Solr name authority (on the right) to the field names in CoataGlue::Person objects (on the left)
 
-* givenname: Given_Name
-* familyname: Family_Name
-* honorific: Honorific
-* jobtitle: Job_Title
-* groupid: GroupID_1
+* **givenname**: Given_Name
+* **familyname**: Family_Name
+* **honorific**: Honorific
+* **jobtitle**: Job_Title
+* **groupid**: GroupID_1
 
 ### Redbox
 
 Settings for integrating with ReDBox. See the [ReDBox integration](./ReDBox-Integration) page for more details.
 
-* directory: ReDBox alerts directory. CoataGlue will write standard metadata in XML to this location.
-* extension: The file extension for XML files.  Must correspond to the ReDBox alerts configuration.
-* handleprefix: Used to build handles from encrypted staff IDs.
-* cryptkey: The secret key for encrypting staff IDs. A 20-digit hexadecimal number.
-* jsonmap: The ReDBox alerts XML map file for crosswalking standard metadata into ReDBox's internal fields
-* solr: The url on the Mint server for running Solr searches.
-* core: The name of the Solr core for Mint lookups 
+* **directory**: ReDBox alerts directory. CoataGlue will write standard metadata in XML to this location.
+* **extension**: The file extension for XML files.  Must correspond to the ReDBox alerts configuration.
+* **handleprefix**: Used to build handles from encrypted staff IDs.
+* **cryptkey**: The secret key for encrypting staff IDs. A 20-digit hexadecimal number.
+* **jsonmap**: The ReDBox alerts XML map file for crosswalking standard metadata into ReDBox's internal fields
+* **solr**: The url on the Mint server for running Solr searches.
+* **core**: The name of the Solr core for Mint lookups 
