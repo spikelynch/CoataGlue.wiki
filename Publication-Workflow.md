@@ -19,7 +19,7 @@ A step-by-step guide to the fairly complicated CoataGlue publication workflow
   <td><strong>Web</strong></td>
   <td>If the metadata's <strong>access</strong> value requires it to be published on the web, a directory is 
       created for it in the appropriate static web hosting directory.  Each of the dataset's datastreams will now
-      have a URL like http://researchdata.your.institution/public/PID/DSID.  The DSID here is a Fedora datastream ID, which CoataGlue will create from the underlying filename (but may adjust in order to fit in with the constraints on allowable Fedora DSIDS).</td>
+      have a URL like <strong>http://researchdata.your.institution/public/PID/DSID</strong>.  The DSID here is a Fedora datastream ID, which CoataGlue will create from the underlying filename (but may adjust in order to fit in with the constraints on allowable Fedora DSIDS).</td>
 </tr>
 <tr>
   <td><strong>Fedora Datastreams</strong></td>
@@ -27,7 +27,7 @@ A step-by-step guide to the fairly complicated CoataGlue publication workflow
 </tr>
 <tr>
   <td><strong>ReDBox</strong></td>
-  <td>A landing page URL is created for the object, which includes the Fedora Commons PID (something like http://researchdata.your.institution/datasets/PID).  The landing page URL will point to wherever Damyata has been deployed.  An XML file with the metadata for this object, including the landing page URL, is written into the ReDBox alerts directory and ingested into ReDBox.</td>
+  <td>A landing page URL is created for the object, which includes the Fedora Commons PID (something like <strong>http://researchdata.your.institution/datasets/PID</strong>).  The landing page URL will point to wherever Damyata has been deployed.  An XML file with the metadata for this object, including the landing page URL, is written into the ReDBox alerts directory and ingested into ReDBox.</td>
 </tr>
 <tr>
 
@@ -38,7 +38,6 @@ A step-by-step guide to the fairly complicated CoataGlue publication workflow
   <td><strong>Publication</strong></td>
   <td>The dataset appears in the RIF-CS feed to ANDS/RDA, with the landing page URL.  When a browser hits the URL, Damyata looks up the record by doing a Solr search for the URL in ReDBox and confirms that the access rights value for the dataset is appropriate.  If it is, Damyata serves a landing page for the dataset, which includes the DC metadata from Fedora and a list of links to the payload datastreams on static hosting.</td>
 </tr>
-
-
-
 </table>
+
+For information on how to set up the publication cycle, see [Damyata Deployment](./Damyata-Deployment)
