@@ -31,12 +31,20 @@ This is a list of key-value pairs which are used to convert the [standard CoataG
 
 A list of key-value pairs which are used to crosswalk the return values from the Solr name authority (on the right) to the field names in CoataGlue::Person objects (on the left)
 
-givenname: Given_Name
-familyname: Family_Name
-honorific: Honorific
-jobtitle: Job_Title
-groupid: GroupID_1
+* givenname: Given_Name
+* familyname: Family_Name
+* honorific: Honorific
+* jobtitle: Job_Title
+* groupid: GroupID_1
 
 ### Redbox
 
-Settings for writing out metadata records which ReDBox will ingest using the new-alerts system.
+Settings for integrating with ReDBox. See the [ReDBox integration](./ReDBox-Integration) page for more details.
+
+* directory: ReDBox alerts directory. CoataGlue will write standard metadata in XML to this location.
+* extension: The file extension for XML files.  Must correspond to the ReDBox alerts configuration.
+* handleprefix: Used to build handles from encrypted staff IDs.
+* cryptkey: The secret key for encrypting staff IDs. A 20-digit hexadecimal number.
+* jsonmap: The ReDBox alerts XML map file for crosswalking standard metadata into ReDBox's internal fields
+* solr: The url on the Mint server for running Solr searches.
+* core: The name of the Solr core for Mint lookups 
