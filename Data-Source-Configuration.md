@@ -32,7 +32,7 @@ Each dataset arrives as a directory containing a CSV file with metadata and one 
 Each dataset arrives as an XML document, whose second-level elements are parsed as metadata fields.  One tag must be specified as containing the paths to one or more payload files.
 
 * **basedir** - the directory in which the XML files will be written by the data capture source
-* **metadatafile ** - a regular expression to match the metadata files
+* **metadatafile** - a regular expression to match the metadata files
 * **datastreams** - elements with this tag will be interpreted as paths to the payload files.
 
 ## Sample Data Source config file
