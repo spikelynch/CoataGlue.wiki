@@ -1,3 +1,5 @@
+![CoataGlue system diagram](https://raw.github.com/spikelynch/CoataGlue/master/doc/images/CoataGlue.png)
+
 The core of CoataGlue is a set of Perl classes and a command line harvest script. It takes datasets with metadata records from a variety of sources and does the following:
 
 * Crosswalks metadata into a standard common metadata format
