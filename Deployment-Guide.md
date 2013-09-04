@@ -1,5 +1,7 @@
 * [Perl Dependencies](./Perl-Dependencies)
 * [Unit Tests](./Unit-Tests)
-* [Configuration](./Configuration)
+* [Global Configuration](./Global-Configuration)
+* [Data Source Configuration](./Data-Source-Configuration)
+* [Fedora Integration](./Fedora-Integration)
 * [Damyata Deployment](./Damyata-Deployment)
 * [ReDBox Integration](./ReDBox-Integration)
