@@ -7,6 +7,15 @@ The global configuration file contains settings which apply to all CoataGlue dat
 * **timeformat** - stftime format string for all timestamps
 * **store** - a writable directory where CoataGlue keeps track of which datasets it has seen and converted
 
+### Repository
+
+Settings for the Fedora Commons repository. See [Damyata Depolyment](./Damyata-Deployment) for more details about how the Fedora repository is used with Damyata to host datasets on the web.
+
+* **baseurl** - Location of the Fedora repository
+* **username** - Fedora admin username
+* **password** - Fedora admin password
+* **model** - A Catmandu data model for storing metadata in the repository
+
 ### Publish
 
 Settings for publishing datasets on the web. See [Damyata Deployment](./Damyata-Deployment) for a detailed explanation of how publishing works and exactly how these settings are used.
