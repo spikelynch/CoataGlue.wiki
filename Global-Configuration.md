@@ -58,5 +58,6 @@ Settings for integrating with ReDBox. See the [ReDBox integration](./ReDBox-Inte
 * **jsonmap**: The ReDBox alerts XML map file for crosswalking standard metadata into ReDBox's internal fields
 * **solr**: The url on the Mint server for running Solr searches.
 * **core**: The name of the Solr core for Mint lookups 
+
 ***
 **[Deployment Guide](./Deployment-Guide) / Prev: [Unit Tests](./Unit Tests) | Next: [Data Source Configuration](./Data-Source-Configuration)**
