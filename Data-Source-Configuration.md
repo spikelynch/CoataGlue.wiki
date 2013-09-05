@@ -1,3 +1,5 @@
+[Deployment Guide](./Deployment-Guide)
+
 CoataGlue is designed to take metadata from a variety of different sources.  A data source is typically equipment or software which produces datasets in a common format.  Each data source has the following:
 
 * a unique name (a string with no spaces)
@@ -11,7 +13,7 @@ Note that different sources can use the same converter, and different sources ca
 
 A global config file, usually called DataSources.cf, which has a section for each data source. The source's name is used as the header. All sources must have three config values **converter**, **ids** and **templates**:
 
-* **converter** - the CoataGlue::Converter class to use
+* **converter** - the CoataGlue::Converter class to usei
 * **ids** - the CoataGlue::ID class to use (currently only CoataGlue::ID::NaiveSequence)
 * **templates** - the directory containing the crosswalk config file and any templates
 
@@ -19,13 +21,6 @@ The CoataGlue::ID class generates unique IDs for this source.  There's only one 
 
 In addition to the three compulsory values, each Converter class has its own config values.
 
-### CoataGlue::Converter::XML
-
-Each dataset arrives as an XML document, whose second-level elements are parsed as metadata fields.  One tag must be specified as containing the paths to one or more payload files.
-
-* **basedir** - the directory in which the XML files will be written by the data capture source
-* **metadatafile** - a regular expression to match the metadata files
-* **datastreams** - elements with this tag will be interpreted as paths to the payload files.
 
 ## Example Data Source config file
 
@@ -71,4 +66,3 @@ Handlers are like small functions which can do common data operations without th
 * **date $DATEPATTERN YEAR MON DAY** 
 * **map $MAP**
 * **timestamp**
-
