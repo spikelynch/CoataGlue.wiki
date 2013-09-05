@@ -1,4 +1,5 @@
 **[Deployment Guide](./Deployment-Guide) / Prev: [Global Configuration](./Global-Configuration) | Next: [Fedora Integration](./Fedora-Integration)**
+***
 
 CoataGlue is designed to take metadata from a variety of different sources.  A data source is typically equipment or software which produces datasets in a common format.  Each data source has the following:
 
@@ -66,3 +67,6 @@ Handlers are like small functions which can do common data operations without th
 * **date $DATEPATTERN YEAR MON DAY** 
 * **map $MAP**
 * **timestamp**
+
+***
+**[Deployment Guide](./Deployment-Guide) / Prev: [Global Configuration](./Global-Configuration) | Next: [Fedora Integration](./Fedora-Integration)**
