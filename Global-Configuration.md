@@ -1,4 +1,4 @@
-[Deployment Guide](./Deployment-Guide)
+**[Deployment Guide](./Deployment-Guide) / Prev: [Unit Tests](./Unit Tests) | Next: [Data Source Configuration](./Data-Source-Configuration)**
 
 The global configuration file contains settings which apply to all CoataGlue data sources. It's in Config::Std format.
 
