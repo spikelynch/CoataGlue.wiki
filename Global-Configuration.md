@@ -9,7 +9,7 @@ The global configuration file contains settings which apply to all CoataGlue dat
 
 ### Repository
 
-Settings for the Fedora Commons repository. See [Damyata Depolyment](./Damyata-Deployment) for more details about how the Fedora repository is used with Damyata to host datasets on the web.
+Settings for the Fedora Commons repository. See [Fedora Integration](./Fedora Integration) and [Damyata Deployment](./Damyata-Deployment) for details about how the Fedora repository is used with Damyata to host datasets on the web.
 
 * **baseurl** - Location of the Fedora repository
 * **username** - Fedora admin username
@@ -21,7 +21,8 @@ Settings for the Fedora Commons repository. See [Damyata Depolyment](./Damyata-D
 Settings for publishing datasets on the web. See [Damyata Deployment](./Damyata-Deployment) for a detailed explanation of how publishing works and exactly how these settings are used.
 
 * **datastreams** - 'urls' or 'files'. Controls how payloads are sent to Fedora Commons
-* **directory** - the root directory where datasets are copied to be published on the web. It should contain subdirectories corresponding to different audiences ('public', 'UTS', etc) with appropriate access controls
+* **directory** - the root directory where datasets are copied to be published on the web. It should contain subdirectories corresponding to publication targets such as 'public', 'UTS', etc.
+* **targets** - a space-delimited list of the publication targets 
 * **datastreamurl** - the base URL of datastreams
 * **dataseturl** - the base URL of datasets
 
@@ -29,8 +30,8 @@ Settings for publishing datasets on the web. See [Damyata Deployment](./Damyata-
 
 This is a list of key-value pairs which are used to convert the [standard CoataGlue metadata](./Metadata)  fieldss for a dataset (on the right) to the Dublin Core values expected by the Fedora repository (on the left)
 
-* **title**: title
-* **description**: description
+* **title**: title) with appropriate access control
+* **description**: description) with appropriate access control
 * **creator**: creator
 * **date**: datecreated
 * **identifier**: id
