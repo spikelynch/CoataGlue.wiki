@@ -24,4 +24,4 @@ Perl dependencies for CoataGlue - these are all available via CPAN and some shou
 * XML::Writer
 
 ***
-**[Deployment Guide](./Deployment-Guide) / Prev: [Basic-Requirements](./Basic-Requirements) | Next: [GLobal Configuration](./Global-Configuration)**
+**[Deployment Guide](./Deployment-Guide) / Prev: [Basic-Requirements](./Basic-Requirements) | Next: [Global Configuration](./Global-Configuration)**
