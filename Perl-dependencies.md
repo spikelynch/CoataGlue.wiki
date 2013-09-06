@@ -1,4 +1,4 @@
-**[Deployment Guide](./Deployment-Guide) / Prev: [Basic-Requirements](./Basic-Requirements) | Next: [Unit Tests](./Unit-Tests)**
+**[Deployment Guide](./Deployment-Guide) / Prev: [Basic-Requirements](./Basic-Requirements) | Next: [GLobal Configuration](./Global-Configuration)**
 ***
 Perl dependencies for CoataGlue
 
@@ -24,4 +24,4 @@ Perl dependencies for CoataGlue
 * XML::Writer
 
 ***
-**[Deployment Guide](./Deployment-Guide) / Prev: [Basic-Requirements](./Basic-Requirements) | Next: [Unit Tests](./Unit-Tests)**
+**[Deployment Guide](./Deployment-Guide) / Prev: [Basic-Requirements](./Basic-Requirements) | Next: [GLobal Configuration](./Global-Configuration)**
