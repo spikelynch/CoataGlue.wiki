@@ -19,8 +19,9 @@ CoataGlue logs using the Log::Log4perl framework.  The config file tells the log
 
 ## GLobal configuration
 
-The global configuration file contains settings which apply to all CoataGlue data sources. It's in Config::Std format.
-harvest.pl 
+The global configuration file (set by the environment variable COATAGLUE_CONFIG) contains settings which apply to all CoataGlue data sources. It's in Config::Std format.  A sample is included in the [test fixtures](/spikelynch/CoataGlue/blob/master/src/t/Fixtures/Config/SampleCoataGlue.cf)
+
+When the config file is parsed, $COATAGLUE will be expanded to the value in the environment variable $COATAGLUE_HOME.
 
 ### General
 
