@@ -1,4 +1,4 @@
-**[Deployment Guide](./Deployment-Guide) / Prev: [Perl Dependencies](./Perl-Dependencies) | Next: [Global Configuration](./Global-Configuration)**
+**[Deployment Guide](./Deployment-Guide) / Prev: [ReDBox Integration](./Redbox-Integration)**
 ***
 
 **NOTE:** successfully running all of the test scripts requires test versions of the Fedora and Damyata servers, so if you really want to run all of these it's probably best to read the rest of this Deployment Guide first and then come back here.
@@ -32,4 +32,4 @@ You can run src/t/000_load.t to test whether all the Perl dependencies have been
 
 
 ***
-**[Deployment Guide](./Deployment-Guide) / Prev: [Perl Dependencies](./Perl-Dependencies) | Next: [Global Configuration](./Global-Configuration)**
+**[Deployment Guide](./Deployment-Guide) / Prev: [ReDBox Integration](./Redbox-Integration)**
