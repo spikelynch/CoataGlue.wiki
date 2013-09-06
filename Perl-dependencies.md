@@ -1,6 +1,6 @@
 **[Deployment Guide](./Deployment-Guide) / Prev: [Basic-Requirements](./Basic-Requirements) | Next: [Global Configuration](./Global-Configuration)**
 ***
-Perl dependencies for CoataGlue
+Perl dependencies for CoataGlue - these are all available via CPAN and some should be available via your linux distribution.  The first of the unit tests, src/t/000_load.t, will check if these are all installed.
 
 * Apache::Solr
 * Catmandu
