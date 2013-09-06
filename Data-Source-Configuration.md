@@ -60,6 +60,12 @@ CoataGlue has a single Templates directory (configured by the COATAGLUE_TEMPLATE
 
 Each crosswalk file must have a section named "metadata", which maps the source's metadata fields (on the right-hand side) to standard metadata fields (on the left-hand side).
 
+### Templates
+
+If the right-hand value in a metadata mapping ends with '.tt', it is interpreted as a template filename.  Templates should be placed in the directory defined by COATAGLUE_TEMPLATES. 
+
+The templates are processed using the Perl [Template Toolkit](http://www.template-toolkit.org/). Each template can access all of the source's native metadata fields.  Examples of some templates can be seen in the [test fixtures](/spikelynch/CoataGlue/tree/master/src/t/Fixtures/Config/Templates).
+
 ### Crosswalk handlers
 
 Handlers are keywords which can do common data operations without the need for a template.
@@ -86,7 +92,7 @@ The map handler lets you define a value mapping for the crosswalk field. This ca
     uts:            uts
     closed:         closed
 
-* **timestamp**
+**timestamp**
 
 This handler appends a timestamp to the end of the field.  It's for testing: when creating dozens of ReDBox records from the same five fixture records, it's good to have a way to tell them apart.
 
