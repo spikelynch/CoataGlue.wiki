@@ -1,4 +1,4 @@
-**[Deployment Guide](./Deployment-Guide) / Prev: [Global Configuration](./Global-Configuration) | Next: [Fedora Integration](./Fedora-Integration)**
+**[Deployment Guide](./Deployment-Guide) / Prev: [Global Configuration](./Global-Configuration) | Next: [Web Hosting](./Web-Hosting)**
 ***
 
 CoataGlue is designed to take metadata from a variety of different sources.  A data source is typically equipment or software which produces datasets in a common format.  Each data source has the following:
@@ -97,4 +97,4 @@ The map handler lets you define a value mapping for the crosswalk field. This ca
 This handler appends a timestamp to the end of the field.  It's for testing: when creating dozens of ReDBox records from the same five fixture records, it's good to have a way to tell them apart.
 
 ***
-**[Deployment Guide](./Deployment-Guide) / Prev: [Global Configuration](./Global-Configuration) | Next: [Fedora Integration](./Fedora-Integration)**
+**[Deployment Guide](./Deployment-Guide) / Prev: [Global Configuration](./Global-Configuration) | Next: [Web Hosting(./Web-Hosting)**
