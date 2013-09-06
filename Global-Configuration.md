@@ -5,7 +5,7 @@ The global configuration file contains settings which apply to all CoataGlue dat
 ### General
 
 * **timeformat** - stftime format string for all timestamps
-* **store** - a writable directory where CoataGlue keeps track of which datasets it has seen and converted
+* **store** - a writable directory where CoataGlue keeps track of which datasets it has senen and converted
 
 ### Repository
 
@@ -22,13 +22,13 @@ Settings for publishing datasets on the web. See [Damyata Deployment](./Damyata-
 
 * **datastreams** - 'urls' or 'files'. Controls how payloads are sent to Fedora Commons
 * **directory** - the root directory where datasets are copied to be published on the web. It should contain subdirectories corresponding to publication targets such as 'public', 'UTS', etc.
-* **targets** - a space-delimited list of the publication targets 
+* **targets** - a space-delimited list of the publication targets n
 * **datastreamurl** - the base URL of datastreams
 * **dataseturl** - the base URL of datasets
 
 ### RepositoryCrosswalk
 
-This is a list of key-value pairs which are used to convert the [standard CoataGlue metadata](./Metadata)  fieldss for a dataset (on the right) to the Dublin Core values expected by the Fedora repository (on the left)
+This is a list of key-value pairs which are used to convert the [standard CoataGlue metadata](./Standard-Metadata) fields for a dataset (on the right) to the Dublin Core values expected by the Fedora repository (on the left)
 
 * **title**: title) with appropriate access control
 * **description**: description) with appropriate access control
