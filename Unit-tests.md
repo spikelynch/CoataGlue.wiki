@@ -10,13 +10,13 @@ For any tests after 000_load.t to run, you must copy src/t/Fixtures/Config/Sampl
 <table>
 <tr><th>Script</th><th>Description</th><th>.cf</Create standard XML metadatath><th>Mint</th><th>Fedora</th><th>Damyata</th></tr>
 <tr><td>000_load.t</td><td>Checks Perl dependencies<td></td><td></td><td></td><td></td></tr>             
-<tr><td>001_init.t</td><td>Create a CoataGlue object</td><td></td><td></td><td></td><td></td></tr>
-<tr><td>002_harvest.t</td><td>Scan data sources</td><td></td><td></td><td></td><td></td></tr>
-<tr><td>00301_converter_FolderCSV.t</td><td>Tests CoataGlue::Converter::FolderCSV</td><td></td><td></td><td></td><td></td></tr>
-<tr><td>00302_converter_XML.t</td><td>Tests CoataGlue::Converter::XML</td><td></td><td></td><td></td><td></td></tr>
-<tr><td>004_metadata_xml.t</td><td>Create standard XML metadata</td><td></td><td></td><td></td><td></td></tr>
-<tr><td>005_write_redbox.t</td><td>Write out standard XML</td><td></td><td></td><td></td><td></td></tr>
-<tr><td>006_fedora.t</td><td>Add datasets and datastreams to Fedora</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>001_init.t</td><td>Create a CoataGlue object</td><td>Y</td><td></td><td></td><td></td></tr>
+<tr><td>002_harvest.t</td><td>Scan data sources</td><td>Y</td><td></td><td></td><td></td></tr>
+<tr><td>00301_converter_FolderCSV.t</td><td>Tests CoataGlue::Converter::FolderCSV</td><td>Y</td><td>Y</td><td></td><td></td></tr>
+<tr><td>00302_converter_XML.t</td><td>Tests CoataGlue::Converter::XML</td><td>Y</td><td>Y</td><td></td><td></td></tr>
+<tr><td>004_metadata_xml.t</td><td>Create standard XML metadata</td><td></td><td>Y</td><td>Y</td><td></td></tr>
+<tr><td>005_write_redbox.t</td><td>Write out standard XML</td><td>Y</td><td>Y</td><td></td><td></td></tr>
+<tr><td>006_fedora.t</td><td>Add datasets and datastreams to Fedora</td><td>Y</td><td>Y</td><td>Y</td><td>Y</td></tr>
 <tr><td>008_people.t</td><td>Lookup researcher details in Mint</td><td></td><td></td><td></td><td></td></tr>
 <tr><td>101_date_handler.t</td><td>Test crosswalk date handler</td><td></td><td></td><td></td><td></td></tr>
 <tr><td>102_encrypt_staff_ids.t</td><td>Test the staff id encryption code</td><td></td><td></td><td></td><td></td></tr>
