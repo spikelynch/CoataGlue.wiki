@@ -1,4 +1,4 @@
-** Deployment Guide / Next: [Basic Requirements](./Basic-Requirements)**
+**Deployment Guide / Next: [Basic Requirements](./Basic-Requirements)**
 ***
 The purpose of CoataGlue is to connect components in a research data capture and management workflow, so deployment is fiddly and somewhat specific to the way UTS is building its own system.  Where possible I've designed the system to allow for alternative components - for example, we're connecting to Fedora via the Catmandu API, which could be used with other repositories - but getting the system up and running on anything else would require some development.  So this deployment guide assumes the use of Fedora, ReDBox and Mint.
 
@@ -10,3 +10,6 @@ The purpose of CoataGlue is to connect components in a research data capture and
 * [Fedora Integration](./Fedora-Integration)
 * [Damyata Deployment](./Damyata-Deployment)
 * [ReDBox Integration](./ReDBox-Integration)
+
+***
+**Deployment Guide / Next: [Basic Requirements](./Basic-Requirements)**
