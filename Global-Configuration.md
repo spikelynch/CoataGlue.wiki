@@ -8,12 +8,14 @@ The harvest.pl script needs the following information via environment variables:
 <table>
 <tr><th>Variable</th><th>Description</th></tr>
 <tr><td>COATAGLUE_HOME</td>        <td>The root directory of the CoataGlue install</td></tr>
-<tr><td>COATAGLUE_PERLLIB</td>     <td>Location of the Perl classes ($COATAGLUE_HOME/src/lib)</td></tr>
+<tr><td>COATAGLUE_PERLLIB</td>     <td>Location of the Perl classes (src/lib in the distribution)</td></tr>
 <tr><td>COATAGLUE_LOG4J</td>       <td>The Log::Log4perl config file</td></tr>
 <tr><td>COATAGLUE_CONFIG</td>      <td>The global configuration file</td></tr>
 <tr><td>COATAGLUE_SOURCES</td>     <td>The data sources configuration file</td></tr>
 <tr><td>COATAGLUE_TEMPLATES</td>   <td>The templates directory</td></tr>
 </table>
+
+CoataGlue logs using the Log::Log4perl framework.  The config file tells the logger which file to log to and allows you to control logging levels for individual classes and test scripts.  See [log4j.properties](/spikelynch/CoataGlue/blob/master/src/log4j.properties) as an example.
 
 ## GLobal configuration
 
