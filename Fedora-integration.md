@@ -1,4 +1,4 @@
-**[Deployment Guide](./Deployment-Guide) / Prev: [Data Source Configuration](./Data Source Configuration) | Next: [Damyata Deployment](./Damyata Deployment)**
+**[Deployment Guide](./Deployment-Guide) / Prev: [Web Hosting](./Web-Hosting) | Next: [Damyata Deployment](./Damyata Deployment)**
 ***
 
 [Fedora Commons](http://www.fedora-commons.org/) is a digital object repository which we are using to give a persistent internal ID to datasets and to associate these datasets with payloads ("datastreams", in Fedora's terminology).
@@ -10,4 +10,4 @@ The configuration fields required by CoataGlue to connect to the Fedora reposito
 CoataGlue connects with Fedora using the [Catmandu API](http://search.cpan.org/~nics/Catmandu-0.0103/) which is part of the [LibreCat](http://librecat.org/) open library tools project.  In theory, it should be possible to get CoataGlue working with a different repository which also has a Catmandu::Store::XXX interface - this would be done by subclassing the CoataGlue::Repository object - but would require some development work.
 
 ***
-**[Deployment Guide](./Deployment-Guide) / Prev: [Data Source Configuration](./Data Source Configuration) | Next: [Damyata Deployment](./Damyata Deployment)**
+**[Deployment Guide](./Deployment-Guide) / Prev: [Web Hosting](./Web-Hosting) | Next: [Damyata Deployment](./Damyata Deployment)**
