@@ -62,11 +62,33 @@ Each crosswalk file must have a section named "metadata", which maps the source'
 
 ### Crosswalk handlers
 
-Handlers are like small functions which can do common data operations without the need for a template.
+Handlers are keywords which can do common data operations without the need for a template.
 
-* **date $DATEPATTERN YEAR MON DAY** 
-* **map $MAP**
+**date DATEPATTERN YEAR MON DAY [HOUR] [MIN] [SEC]**
+
+Parses dates and/or times. DATEPATTERN is a regular expression which matches date components. It should be followed by the keywords YEAR, MON, DAY, and optionally HOUR, MIN and SEC, in the order in which they are matched by DATEPATTERN.
+
+For example, this date handler will parse dates in the format "2013-10-31"
+
+    datecreated collectiondate date (\d+)-(\d+)-(\d+) YEAR MON DAY
+
+A date handler needs to have YEAR, MON and DAY: the time keywords HOUR, MIN and SEC are optional
+
+**map MAPNAME**
+
+The map handler lets you define a value mapping for the crosswalk field. This can be useful if a data capture app uses different terminology than CoataGlue.  The value mapping is defined as another section in the config file and referred to by its heading.  For example, this handler maps the access value 'open access' to 'public', 'uts' to 'uts' etc.
+
+    [metadata]
+    access access map _mapaccess
+    
+    [_mapaccess]
+    open access:    public
+    uts:            uts
+    closed:         closed
+
 * **timestamp**
+
+This handler appends a timestamp to the end of the field.  It's for testing: when creating dozens of ReDBox records from the same five fixture records, it's good to have a way to tell them apart.
 
 ***
 **[Deployment Guide](./Deployment-Guide) / Prev: [Global Configuration](./Global-Configuration) | Next: [Fedora Integration](./Fedora-Integration)**
