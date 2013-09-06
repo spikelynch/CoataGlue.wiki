@@ -4,12 +4,12 @@ The purpose of CoataGlue is to connect components in a research data capture and
 
 * [Basic Requirements](./Basic-Requirements)
 * [Perl Dependencies](./Perl-Dependencies)
-* [Unit Tests](./Unit-Tests)
 * [Global Configuration](./Global-Configuration)
 * [Data Source Configuration](./Data-Source-Configuration)
 * [Fedora Integration](./Fedora-Integration)
 * [Damyata Deployment](./Damyata-Deployment)
 * [ReDBox Integration](./ReDBox-Integration)
+* [Unit Tests](./Unit-Tests)
 
 ***
 **Deployment Guide / Next: [Basic Requirements](./Basic-Requirements)**
