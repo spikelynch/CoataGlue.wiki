@@ -14,7 +14,7 @@ Perl dependencies for CoataGlue
 * Getopt::Std
 * Log::Log4perl
 * MIME::Types
-* Module::Pluggable**[Deployment Guide](./Deployment-Guide) / N**[Deployment Guide](./Deployment-Guide) / Next: [Unit Tests](./Unit-Tests)**ext: [Unit Tests](./Unit-Tests)**
+* Module::Pluggable
 * Test::More
 * Test::WWW::Mechanize
 * Text::CSV
