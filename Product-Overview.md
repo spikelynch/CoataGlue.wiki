@@ -9,4 +9,4 @@ The core of CoataGlue is a set of Perl classes and a command line harvest script
 
 CoataGlue also includes Damyata, a Dancer web app which uses the access rights metadata in ReDBox to control access to datasets and generates landing pages for datasets with links to the datastream payloads.
 
-The current version works with the three DC18 data capture applications and the UTS ReDBox/Mint research data catalogue. The software has been designed to be extensible to more data capture formats (using a plugin model) and talks to the Fedora Commons repository using the Catmandu API.
+The current version works with the three DC18 data capture applications and the UTS ReDBox/Mint research data catalogue. The software is extensible to more data capture formats (using a plugin model) and talks to the Fedora Commons repository using the Catmandu API.
