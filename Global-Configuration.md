@@ -1,6 +1,24 @@
 **[Deployment Guide](./Deployment-Guide) / Prev: [Perl Dependencies](./Perl-Dependencies) | Next: [Data Source Configuration](./Data-Source-Configuration)**
 ***
+
+## Environment variables
+
+The harvest.pl script needs the following information via environment variables:
+
+<table>
+<tr><th>Variable</th><th>Description</th></tr>
+<tr><td>COATAGLUE_HOME</td>        <td>The root directory of the CoataGlue install</td></tr>
+<tr><td>COATAGLUE_PERLLIB</td>     <td>Location of the Perl classes ($COATAGLUE_HOME/src/lib)</td></tr>
+<tr><td>COATAGLUE_LOG4J</td>       <td>The Log::Log4perl config file</td></tr>
+<tr><td>COATAGLUE_CONFIG</td>      <td>The global configuration file</td></tr>
+<tr><td>COATAGLUE_SOURCES</td>     <td>The data sources configuration file</td></tr>
+<tr><td>COATAGLUE_TEMPLATES</td>   <td>The templates directory</td></tr>
+</table>
+
+## GLobal configuration
+
 The global configuration file contains settings which apply to all CoataGlue data sources. It's in Config::Std format.
+harvest.pl 
 
 ### General
 
