@@ -1,6 +1,14 @@
 **[Deployment Guide](./Deployment-Guide) / Prev: [Perl Dependencies](./Perl-Dependencies) | Next: [Global Configuration](./Global-Configuration)**
 ***
 
+**NOTE:** successfully running all of the test scripts requires test versions of the Fedora and Damyata servers, so if you really want to run all of these it's probably best to read the rest of this Deployment Guide first and then come back here.
+
+If you just want to test the basics, 000_load.t, 001_init.t and 002_harvest.t can be run on their own and will check that the basic system components are in place.
+
+For any tests to run, you must copy src/t/Fixtures/Config/SampleCoataGlue.conf to CoataGlue.conf and 
+
+
+
 * 000_load.t                    
 * 001_init.t                    
 * 002_harvest.t                 
@@ -22,9 +30,6 @@ You can run src/t/000_load.t to test whether all the Perl dependencies have been
 
 ***
 
-You'll need to set up a global config file in the test fixtures directory.  Go to src/t/Fixtures/Config and copy SampleCoataGlue.conf to CoataGlue.conf, and then edit the latter to point the various components at your test environment.
-
-Once that's done, cd to  **prove** in src/ 
 
 ***
 **[Deployment Guide](./Deployment-Guide) / Prev: [Perl Dependencies](./Perl-Dependencies) | Next: [Global Configuration](./Global-Configuration)**
