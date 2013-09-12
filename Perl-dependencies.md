@@ -15,6 +15,7 @@ Perl dependencies for CoataGlue - these are all available via CPAN and some shou
 * Log::Log4perl
 * MIME::Types
 * Module::Pluggable
+* Number::Bytes::Human
 * Test::More
 * Test::WWW::Mechanize
 * Text::CSV
