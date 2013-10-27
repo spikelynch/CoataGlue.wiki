@@ -1,4 +1,4 @@
-**[Deployment Guide](./Deployment-Guide) / Prev: [ReDBox Integration](./Redbox-Integration)**
+**[Deployment Guide](./Deployment-Guide) / Prev: [ReDBox Integration](./Redbox-Integration) | Next: [Running CoataGlue](./Running-CoataGlue)**
 ***
 
 **NOTE:** successfully running all of the test scripts requires test versions of the Fedora and Damyata servers and a Mint server to do researcher ID lookups, which is why this page is at the end.
@@ -26,4 +26,4 @@ For any tests after 000_load.t to run, you must copy src/t/Fixtures/Config/Sampl
 </table>
 
 ***
-**[Deployment Guide](./Deployment-Guide) / Prev: [ReDBox Integration](./Redbox-Integration)**
+**[Deployment Guide](./Deployment-Guide) / Prev: [ReDBox Integration](./Redbox-Integration) | Next: [Running CoataGlue](./Running-CoataGlue)**
