@@ -25,12 +25,12 @@ The harvest script is /src/coataglue.pl.  This script does the following:
 
 The harvest script is still a bit annoying and fiddly: apologies.  Here are its command line options:
 
--t Run in test mode - writes out the datasets to the test directory (configured as Redbox.testdirectory), doesn't record anything in the history
--g Run for real - write datasets to Redbox.directory and record that they've been scanned in the history
--l -s SOURCE - Dumps out the history for SOURCE, including the metadata file, id # and status for each dataset
--l - Dumps out the history for all sources
--s SOURCE - Only scan for a single source.  Can be used with -t or -g
--s SOURCE -d ID - Scan a single dataset.  Will process the dataset whether or not it's in the history. Needs -s SOURCE as well.
+* -t Run in test mode - writes out the datasets to the test directory (configured as Redbox.testdirectory), doesn't record anything in the history
+* -g Run for real - write datasets to Redbox.directory and record that they've been scanned in the history
+* -l -s SOURCE - Dumps out the history for SOURCE, including the metadata file, id # and status for each dataset
+* -l - Dumps out the history for all sources
+* -s SOURCE - Only scan for a single source.  Can be used with -t or -g
+* -s SOURCE -d ID - Scan a single dataset.  Will process the dataset whether or not it's in the history. Needs -s SOURCE as well.
 
 The stuff for rescanning datasets is still a bit half-baked, because if ReDBox sees a particular XML file and processes it, it will never process a file with the same name again.  If you re-harvest say "MIF3" with coataglue.pl -s MIF -d 3, coataglue will write out MIF.3.xml to the ReDBox alerts directory, and if ReDBox has already harvested it it will ignore it.
 
@@ -44,7 +44,19 @@ coataglue needs a bunch of environment variables set so that it knows the locati
 * harvest_test.sh - same as harvest.sh but runs coataglue.pl -t (test harvest everything)
 * cg_env.sh - this just sets the environment variables - handy for running in your shell so that you can then run coataglue.pl directly.
 
-## 
+## Logging
+
+CoataGlue uses Log::Log4perl - this is highly configurable via the log4j.properties file - see the harvest and cg_env scripts for its location.
+
+Setting the logging level to DEBUG will dump out stacks of information into the logs: setting it to TRACE will dump out a ridiculous amount.
+
+You can set the logging levels differently for different CoataGlue modules. The general rule is that a class's logger is its full name with "." instead of "::".  These are the four most useful loggers for debugging harvest problems
+
+    CoataGlue::Source            => log4j.logger.CoataGlue.Source
+    CoataGlue::Dataset           => log4j.logger.CoataGlue.Dataset
+    CoataGlue::Datastream        => log4j.logger.CoataGlue.Datastream
+    CoataGlue::Converter::XML    => log4j.logger.CoataGlue.Converter.XML
+    coataglue.pl                 => log4j.logger.CoataGlue.coataglue_pl
 
 ***
 **[Deployment Guide](./Deployment-Guide) / Prev: [Unit Tests](./Unit-Tests)**
