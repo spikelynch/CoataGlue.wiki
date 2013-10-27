@@ -1,6 +1,6 @@
 **[Deployment Guide](./Deployment-Guide) / Prev: [Unit Tests](./Unit-Tests)**
 ***
-Assuming all of the configuration and testing has beeen done, you can now start to run harvests
+Assuming all of the configuration and testing has beeen done, you can now start to run harvests.
 
 ## The harvest cycle
 
@@ -48,15 +48,24 @@ coataglue needs a bunch of environment variables set so that it knows the locati
 
 CoataGlue uses Log::Log4perl - this is highly configurable via the log4j.properties file - see the harvest and cg_env scripts for its location.
 
-Setting the logging level to DEBUG will dump out stacks of information into the logs: setting it to TRACE will dump out a ridiculous amount.
+Here are the logging levels the CoataGlue code uses:
 
-You can set the logging levels differently for different CoataGlue modules. The general rule is that a class's logger is its full name with "." instead of "::".  These are the four most useful loggers for debugging harvest problems
+* TRACE - insane amounts of detail
+* DEBUG - less than TRACE but still too much for production work
+* INFO - will log significant events like ingesting a dataset.  Probably where we want it for production.
+* WARN - warns of data integrity problems, mostly
+* ERROR - anything that stops an essential stage of the cycle for a dataset is an ERROR.
 
-    CoataGlue::Source            => log4j.logger.CoataGlue.Source
-    CoataGlue::Dataset           => log4j.logger.CoataGlue.Dataset
-    CoataGlue::Datastream        => log4j.logger.CoataGlue.Datastream
-    CoataGlue::Converter::XML    => log4j.logger.CoataGlue.Converter.XML
-    coataglue.pl                 => log4j.logger.CoataGlue.coataglue_pl
+You can set the logging levels differently for different CoataGlue modules. The general rule is that a class's logger is its full name with "." instead of "::".  These are the most useful loggers for debugging harvest problems
+
+    CoataGlue::Source                  => log4j.logger.CoataGlue.Source
+    CoataGlue::Dataset                 => log4j.logger.CoataGlue.Dataset
+    CoataGlue::Datastream              => log4j.logger.CoataGlue.Datastream
+    CoataGlue::Converter::XML          => log4j.logger.CoataGlue.Converter.XML
+    CoataGlue::Converter::FolderCSV    => log4j.logger.CoataGlue.Converter.XML
+    coataglue.pl                       => log4j.logger.CoataGlue.coataglue_pl
+
+Log4perl allows us to trigger email notifications for certain logging levels - we'll probably use this on WARN and ERROR once it's up and running automatically.
 
 ***
 **[Deployment Guide](./Deployment-Guide) / Prev: [Unit Tests](./Unit-Tests)**
