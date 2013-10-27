@@ -11,6 +11,7 @@ The purpose of CoataGlue is to connect components in a research data capture and
 * [Damyata Deployment](./Damyata-Deployment)
 * [ReDBox Integration](./ReDBox-Integration)
 * [Unit Tests](./Unit-Tests)
+* [Running CoataGlue](./Running-CoataGlue)
 
 ***
 **Deployment Guide / Next: [Basic Requirements](./Basic-Requirements)**
