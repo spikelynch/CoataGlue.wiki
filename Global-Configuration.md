@@ -27,6 +27,7 @@ When the config file is parsed, $COATAGLUE will be expanded to the value in the 
 
 * **timeformat** - stftime format string for all timestamps
 * **store** - a writable directory where CoataGlue keeps track of which datasets it has senen and converted
+* **handles** - your Handle prefix ("http://hdl.handle.net/$YOURCODE/")
 
 ### Repository
 
@@ -73,10 +74,16 @@ A list of key-value pairs which are used to crosswalk the return values from the
 Settings for integrating with ReDBox. See the [ReDBox integration](./ReDBox-Integration) page for more details.
 
 * **directory**: ReDBox alerts directory. CoataGlue will write standard metadata in XML to this location.
+* **testdirectory**: Used for testing ReDBox output without actually ingesting.
 * **extension**: The file extension for XML files.  Must correspond to the ReDBox alerts configuration.
-* **handleprefix**: Used to build handles from encrypted staff IDs.
+* **staffhandle**: Prefix for building staff handles.
+* **datasethandle**: Prefix for building dataset handles
+* **handlerequest**: Template file for creating handle request files
 * **cryptkey**: The secret key for encrypting staff IDs. A 20-digit hexadecimal number.
 * **jsonmap**: The ReDBox alerts XML map file for crosswalking standard metadata into ReDBox's internal fields
+
+### Mint
+
 * **solr**: The url on the Mint server for running Solr searches.
 * **core**: The name of the Solr core for Mint lookups 
 
