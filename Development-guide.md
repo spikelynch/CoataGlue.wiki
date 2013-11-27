@@ -1,16 +1,4 @@
-# Classes
+Developer documentation generated from the Perl pod docs in the CoataGlue source files.
 
-* [CoataGlue::Source](./Source/)
-* [CoataGlue::Converter](./Converter/)
-* [CoataGlue::Converter::XML](./Converter-XML/)
-* [CoataGlue::Converter::FolderCSV](./Converter-FolderCSV/)
+- **[CoataGlue](../blob/master/doc/pod/CoataGlue.pod)**
 
-# Configuration
-
-* [Templates](./Templates)
-* [Common Metadata](./Common-Metadata/)
-
-# Repositories
-
-* [CoataGlue::Repository](./Repository)
-* [Damyata](./Damyata)
