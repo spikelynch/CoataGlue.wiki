@@ -36,6 +36,5 @@ The best starting point for understanding this system is the documentation for t
 
 - **[CoataGlue::Test](../blob/master/doc/pod/CoataGlue/Test.md)** - Utilities for test fixtures
 
-
-
+- **[Damyata](../blob/master/doc/pod/Damyata.md)** - A simple Dancer app which generates landing pages for datasets based on their ReDBox and Fedora records.
 
